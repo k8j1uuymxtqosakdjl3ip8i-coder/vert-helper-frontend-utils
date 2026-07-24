@@ -1,0 +1,35 @@
+node_modules
+
+/.cache
+/build
+/public/build
+.env
+.env.development
+.env.quality-test
+.env.homolog
+.env.production
+
+# Security reports
+/reports
+
+.bmad-core
+.cursor
+.claude
+.windsurf
+web-bundles
+.roomodes
+.gemini
+
+files/
+wireframes/
+docs/utils/doc-backend/
+GEMINI.md
+CLAUDE.md
+crush.json
+.crush.json
+package-lock.json
+pnpm-lock.yaml
+
+# TypeScript compiled files (should only be in /build)
+app/**/*.js
+app/**/*.js.map

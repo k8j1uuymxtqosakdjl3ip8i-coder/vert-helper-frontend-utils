@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: #f8fafc;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at 0% 0%, rgba(14, 116, 144, 0.08), transparent 35%),
+    radial-gradient(circle at 100% 20%, rgba(21, 128, 61, 0.08), transparent 35%),
+    var(--surface);
+}
